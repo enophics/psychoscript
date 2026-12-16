@@ -66,7 +66,7 @@ Still unbounded:
   - `gc_bench loop palette --events 100000`;
   - `gc_bench loop large --events 20000`.
 - **What gc_bench does:** it drives each program in `bench/gc/` as a future on one thread, looping on
-  `await nextEvent()` as an OpenTUI plugin does. It reports:
+  `await nextEvent()` as an ClawTUI plugin does. It reports:
   - event (or frame) latency;
   - live and peak bytes, from a counting allocator;
   - the process footprint;

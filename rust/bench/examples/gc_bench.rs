@@ -1,5 +1,5 @@
 //! Memory benchmarks for long-lived runs: a program looping on `await nextEvent()`, driven as a future on this
-//! thread the way an OpenTUI host drives its plugins. Build with `--features gc-stats`.
+//! thread the way an ClawTUI host drives its plugins. Build with `--features gc-stats`.
 //!
 //! Usage:
 //! - `gc_bench loop PROGRAM [--events N]`: one run of `bench/gc/PROGRAM.js` handling N events.
